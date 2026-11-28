@@ -15,6 +15,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dialed.frusoft.dev/"/>
   </url>
   <url>
+    <loc>https://dialed.frusoft.dev/guides/dial-in-light-roast-espresso/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dialed.frusoft.dev/guides/dial-in-light-roast-espresso/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dialed.frusoft.dev/es/guides/calibrar-espresso-tueste-claro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dialed.frusoft.dev/guides/dial-in-light-roast-espresso/"/>
+  </url>
+  <url>
     <loc>https://dialed.frusoft.dev/guides/espresso-shot-time/</loc>
     <lastmod>2026-11-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dialed.frusoft.dev/guides/espresso-shot-time/"/>
@@ -30,10 +37,17 @@
   </url>
   <url>
     <loc>https://dialed.frusoft.dev/guides/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dialed.frusoft.dev/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dialed.frusoft.dev/es/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dialed.frusoft.dev/guides/"/>
+  </url>
+  <url>
+    <loc>https://dialed.frusoft.dev/es/guides/calibrar-espresso-tueste-claro/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dialed.frusoft.dev/guides/dial-in-light-roast-espresso/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dialed.frusoft.dev/es/guides/calibrar-espresso-tueste-claro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dialed.frusoft.dev/guides/dial-in-light-roast-espresso/"/>
   </url>
   <url>
     <loc>https://dialed.frusoft.dev/es/guides/cuanto-debe-durar-un-espresso/</loc>
@@ -51,7 +65,7 @@
   </url>
   <url>
     <loc>https://dialed.frusoft.dev/es/guides/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dialed.frusoft.dev/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dialed.frusoft.dev/es/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dialed.frusoft.dev/guides/"/>
