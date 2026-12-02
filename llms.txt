@@ -1,0 +1,25 @@
+# Dialed
+
+> Dialed is an espresso dial-in app and coffee journal for iPhone and Android, made by Frusoft. Log a shot in about ten seconds, say how it tasted, and get one clear grind tip for the next shot in your grinder's own numbers.
+
+Dialed is free to download with no ads and no account, and works offline. It works with any espresso machine and any grinder, stepped or stepless, and also supports other brew methods (V60 and pour-over, AeroPress, French press, Moka pot, Chemex, drip, cold brew). The site is available in English and Spanish and has practical espresso guides on topics such as sour or bitter shots, shot time and dialing in light roasts.
+
+## Main pages
+- [Dialed: Espresso Dial-In App & Coffee Journal](https://dialed.frusoft.dev/): Dialed is the espresso journal that tells you what to change next. Log a shot in 10 seconds, get one clear grind tip. Free, private, no account.
+
+## Guides
+- [How to dial in light roast espresso](https://dialed.frusoft.dev/guides/dial-in-light-roast-espresso/): Light roasts are harder to extract. Start finer, hotter and at a longer ratio, give the beans time to rest, and fix sourness one change at a time.
+- [How long should an espresso shot take?](https://dialed.frusoft.dev/guides/espresso-shot-time/): Why 25 to 30 seconds is a good starting point but not a rule, what shot time can and cannot tell you, and how to use it when you dial in.
+- [Sour or bitter espresso: what to change first](https://dialed.frusoft.dev/guides/espresso-sour-or-bitter/): Sour espresso usually needs a finer grind or a longer shot; bitter usually needs a coarser grind or a shorter one. How to read the cup and fix it in one change.
+- [Espresso guides: dial in and fix shots](https://dialed.frusoft.dev/guides/): Practical espresso guides: how to read a shot, what to change when it tastes sour or bitter, and how to use shot time. By the makers of Dialed.
+
+## Español
+- [Dialed: app para calibrar espresso y diario de café](https://dialed.frusoft.dev/es/): Dialed es el diario de espresso que te dice qué cambiar en el próximo shot. Registra un shot en 10 segundos y recibe un consejo de molienda. Gratis, sin cuenta.
+- [Cómo calibrar un espresso de tueste claro](https://dialed.frusoft.dev/es/guides/calibrar-espresso-tueste-claro/): Los tuestes claros cuestan más de extraer. Empieza más fino, más caliente y con un ratio más largo, deja reposar los granos y corrige la acidez de a un cambio.
+- [¿Cuánto debe durar un shot de espresso?](https://dialed.frusoft.dev/es/guides/cuanto-debe-durar-un-espresso/): Por qué 25 a 30 segundos es un buen punto de partida pero no una regla, qué puede y qué no puede decirte el tiempo del shot y cómo usarlo al calibrar.
+- [Espresso ácido o amargo: qué cambiar primero](https://dialed.frusoft.dev/es/guides/espresso-acido-o-amargo/): El espresso ácido suele pedir una molienda más fina o más bebida; el amargo, una más gruesa o menos. Cómo leer la taza y corregirlo con un solo cambio.
+- [Guías de espresso: calibrar y corregir shots](https://dialed.frusoft.dev/es/guides/): Guías prácticas de espresso: cómo leer un shot, qué cambiar cuando sale ácido o amargo y cómo usar el tiempo del shot. De los creadores de Dialed.
+
+## Optional
+- [Support](https://dialed.frusoft.dev/support/): Help with Dialed, the espresso dial-in app: logging shots, grind suggestions, backups and Dialed Pro.
+- [Privacy Policy](https://dialed.frusoft.dev/privacy/): How Dialed handles your data: your coffee journal stays on your phone, no account, no ads.
